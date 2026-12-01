@@ -90,9 +90,9 @@
                     <div>
                         <span class="progress">
                             
-                                <span style="background-color:#00ADD8; width:83.382%;" class="progress-item"/>
+                                <span style="background-color:#00ADD8; width:83.381%;" class="progress-item"/>
                             
-                                <span style="background-color:#3178c6; width:10.426%;" class="progress-item"/>
+                                <span style="background-color:#3178c6; width:10.427%;" class="progress-item"/>
                             
                                 <span style="background-color:#F05138; width:2.336%;" class="progress-item"/>
                             
@@ -136,7 +136,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Go</span>
-                                <span class="percent">83.382%</span>
+                                <span class="percent">83.381%</span>
                             </li>
                         
                             <li>
@@ -145,7 +145,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">TypeScript</span>
-                                <span class="percent">10.426%</span>
+                                <span class="percent">10.427%</span>
                             </li>
                         
                             <li>

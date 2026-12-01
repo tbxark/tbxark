@@ -4,12 +4,12 @@
     {
       "icon": "star",
       "name": "Stars",
-      "value": "9561"
+      "value": "9565"
     },
     {
       "icon": "repo-forked",
       "name": "Forks",
-      "value": "1727"
+      "value": "1728"
     },
     {
       "icon": "diff",
@@ -19,12 +19,12 @@
     {
       "icon": "git-pull-request",
       "name": "Total pull requests (2026)",
-      "value": "15"
+      "value": "16"
     },
     {
       "icon": "repo-push",
       "name": "All-time contributions",
-      "value": "6823"
+      "value": "6824"
     },
     {
       "icon": "repo",
