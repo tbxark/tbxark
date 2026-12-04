@@ -4,17 +4,17 @@
     {
       "icon": "star",
       "name": "Stars",
-      "value": "9564"
+      "value": "9567"
     },
     {
       "icon": "repo-forked",
       "name": "Forks",
-      "value": "1730"
+      "value": "1731"
     },
     {
       "icon": "diff",
       "name": "Lines of code changed",
-      "value": "3680754"
+      "value": "3727124"
     },
     {
       "icon": "git-pull-request",
@@ -24,7 +24,7 @@
     {
       "icon": "repo-push",
       "name": "All-time contributions",
-      "value": "6925"
+      "value": "6937"
     },
     {
       "icon": "repo",
