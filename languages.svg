@@ -90,21 +90,21 @@
                     <div>
                         <span class="progress">
                             
-                                <span style="background-color:#00ADD8; width:76.191%;" class="progress-item"/>
+                                <span style="background-color:#00ADD8; width:75.667%;" class="progress-item"/>
                             
-                                <span style="background-color:#3178c6; width:18.213%;" class="progress-item"/>
+                                <span style="background-color:#3178c6; width:18.663%;" class="progress-item"/>
                             
-                                <span style="background-color:#F05138; width:2.082%;" class="progress-item"/>
+                                <span style="background-color:#F05138; width:2.068%;" class="progress-item"/>
                             
-                                <span style="background-color:#000080; width:2.068%;" class="progress-item"/>
+                                <span style="background-color:#000080; width:2.054%;" class="progress-item"/>
                             
-                                <span style="background-color:#f1e05a; width:0.610%;" class="progress-item"/>
+                                <span style="background-color:#f1e05a; width:0.718%;" class="progress-item"/>
                             
-                                <span style="background-color:#89e051; width:0.322%;" class="progress-item"/>
+                                <span style="background-color:#89e051; width:0.320%;" class="progress-item"/>
                             
-                                <span style="background-color:#41b883; width:0.189%;" class="progress-item"/>
+                                <span style="background-color:#41b883; width:0.188%;" class="progress-item"/>
                             
-                                <span style="background-color:#427819; width:0.149%;" class="progress-item"/>
+                                <span style="background-color:#427819; width:0.148%;" class="progress-item"/>
                             
                                 <span style="background-color:#00ADD8; width:0.063%;" class="progress-item"/>
                             
@@ -114,7 +114,7 @@
                             
                                 <span style="background-color:#701516; width:0.020%;" class="progress-item"/>
                             
-                                <span style="background-color:#00B4AB; width:0.019%;" class="progress-item"/>
+                                <span style="background-color:#00B4AB; width:0.018%;" class="progress-item"/>
                             
                                 <span style="background-color:#DA3434; width:0.015%;" class="progress-item"/>
                             
@@ -138,7 +138,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Go</span>
-                                <span class="percent">76.191%</span>
+                                <span class="percent">75.667%</span>
                             </li>
                         
                             <li>
@@ -147,7 +147,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">TypeScript</span>
-                                <span class="percent">18.213%</span>
+                                <span class="percent">18.663%</span>
                             </li>
                         
                             <li>
@@ -156,7 +156,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Swift</span>
-                                <span class="percent">2.082%</span>
+                                <span class="percent">2.068%</span>
                             </li>
                         
                             <li>
@@ -165,7 +165,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Lua</span>
-                                <span class="percent">2.068%</span>
+                                <span class="percent">2.054%</span>
                             </li>
                         
                             <li>
@@ -174,7 +174,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">JavaScript</span>
-                                <span class="percent">0.610%</span>
+                                <span class="percent">0.718%</span>
                             </li>
                         
                             <li>
@@ -183,7 +183,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Shell</span>
-                                <span class="percent">0.322%</span>
+                                <span class="percent">0.320%</span>
                             </li>
                         
                             <li>
@@ -192,7 +192,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Vue</span>
-                                <span class="percent">0.189%</span>
+                                <span class="percent">0.188%</span>
                             </li>
                         
                             <li>
@@ -201,7 +201,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Makefile</span>
-                                <span class="percent">0.149%</span>
+                                <span class="percent">0.148%</span>
                             </li>
                         
                             <li>
@@ -246,7 +246,7 @@
                                     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                                 </svg>
                                 <span class="lang">Dart</span>
-                                <span class="percent">0.019%</span>
+                                <span class="percent">0.018%</span>
                             </li>
                         
                             <li>
