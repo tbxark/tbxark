@@ -14,7 +14,7 @@
     {
       "icon": "diff",
       "name": "Lines of code changed",
-      "value": "3871818"
+      "value": "3926243"
     },
     {
       "icon": "git-pull-request",
@@ -24,12 +24,12 @@
     {
       "icon": "repo-push",
       "name": "All-time contributions",
-      "value": "6989"
+      "value": "6998"
     },
     {
       "icon": "repo",
       "name": "Repositories with contributions",
-      "value": "132"
+      "value": "133"
     }
   ]
 }
