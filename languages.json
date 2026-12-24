@@ -2,136 +2,136 @@
   "languages": [
     {
       "name": "Go",
-      "size": 21794394,
+      "size": 21798060,
       "occurrences": 26,
       "color": "#00ADD8",
-      "proportion": 72.09791138832648
+      "proportion": 72.10129718139214
     },
     {
       "name": "TypeScript",
-      "size": 6750380,
+      "size": 6750379,
       "occurrences": 17,
       "color": "#3178c6",
-      "proportion": 22.330893856352752
+      "proportion": 22.3281834422893
     },
     {
       "name": "Swift",
       "size": 595027,
       "occurrences": 16,
       "color": "#F05138",
-      "proportion": 1.9684054495693588
+      "proportion": 1.968166825761202
     },
     {
       "name": "Lua",
       "size": 584394,
       "occurrences": 1,
       "color": "#000080",
-      "proportion": 1.9332304824749733
+      "proportion": 1.9329961228211356
     },
     {
       "name": "JavaScript",
       "size": 254910,
       "occurrences": 22,
       "color": "#f1e05a",
-      "proportion": 0.8432663276619805
+      "proportion": 0.8431641010488398
     },
     {
       "name": "Shell",
       "size": 103781,
       "occurrences": 17,
       "color": "#89e051",
-      "proportion": 0.3433173384766702
+      "proportion": 0.3432757191595059
     },
     {
       "name": "Vue",
       "size": 53470,
       "occurrences": 2,
       "color": "#41b883",
-      "proportion": 0.17688380424497313
+      "proportion": 0.17686236115915996
     },
     {
       "name": "Makefile",
       "size": 42585,
       "occurrences": 29,
       "color": "#427819",
-      "proportion": 0.14087519737744866
+      "proportion": 0.14085811950556998
     },
     {
       "name": "Go Template",
       "size": 17872,
       "occurrences": 3,
       "color": "#00ADD8",
-      "proportion": 0.05912226200609986
+      "proportion": 0.05911509479402481
     },
     {
       "name": "Dockerfile",
       "size": 7824,
       "occurrences": 10,
       "color": "#384d54",
-      "proportion": 0.025882530099357953
+      "proportion": 0.025879392438924023
     },
     {
       "name": "C",
       "size": 7319,
       "occurrences": 2,
       "color": "#555555",
-      "proportion": 0.02421194245874244
+      "proportion": 0.024209007318569134
     },
     {
       "name": "Ruby",
       "size": 5574,
       "occurrences": 8,
       "color": "#701516",
-      "proportion": 0.01843931783918983
+      "proportion": 0.018437082496748785
     },
     {
       "name": "Dart",
       "size": 5249,
       "occurrences": 1,
       "color": "#00B4AB",
-      "proportion": 0.017364187179387768
+      "proportion": 0.017362082171767917
     },
     {
       "name": "CMake",
       "size": 4205,
       "occurrences": 2,
       "color": "#DA3434",
-      "proportion": 0.013910536690669759
+      "proportion": 0.013908850358598608
     },
     {
       "name": "Objective-C",
       "size": 603,
       "occurrences": 1,
       "color": "#438eff",
-      "proportion": 0.001994780885725057
+      "proportion": 0.0019945390645029633
     },
     {
       "name": "Java",
       "size": 559,
       "occurrences": 1,
       "color": "#b07219",
-      "proportion": 0.001849224734859547
+      "proportion": 0.001849000558967092
     },
     {
       "name": "C++",
       "size": 325,
       "occurrences": 1,
       "color": "#f34b7d",
-      "proportion": 0.0010751306598020623
+      "proportion": 0.0010750003249808675
     },
     {
       "name": "Jinja",
       "size": 241,
       "occurrences": 1,
       "color": "#a52a22",
-      "proportion": 0.0007972507354224522
+      "proportion": 0.0007971540871396587
     },
     {
       "name": "Vim Snippet",
       "size": 172,
       "occurrences": 1,
       "color": "#199f4b",
-      "proportion": 0.0005689922261106298
+      "proportion": 0.0005689232489129514
     }
   ]
 }
