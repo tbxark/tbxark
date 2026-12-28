@@ -9,8 +9,3 @@
 ## Github Stats
 
 [![overview](https://raw.githubusercontent.com/TBXark/TBXark/refs/heads/stats/overview.svg)](https://github.com/TBXark/github-status) [![languages](https://raw.githubusercontent.com/TBXark/TBXark/refs/heads/stats/languages.svg)](https://github.com/TBXark/github-status)
-
-
-
-
-> Archived projects can be found at [@tbxark-arc](https://github.com/tbxark-arc)
