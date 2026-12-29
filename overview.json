@@ -9,12 +9,12 @@
     {
       "icon": "repo-forked",
       "name": "Forks",
-      "value": "1756"
+      "value": "1757"
     },
     {
       "icon": "diff",
       "name": "Lines of code changed",
-      "value": "3688252"
+      "value": "3053519"
     },
     {
       "icon": "git-pull-request",
@@ -24,7 +24,7 @@
     {
       "icon": "repo-push",
       "name": "All-time contributions",
-      "value": "7439"
+      "value": "7454"
     },
     {
       "icon": "repo",
